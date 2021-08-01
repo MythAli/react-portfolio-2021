@@ -1,24 +1,39 @@
-import logo from "./logo.svg";
-import "./App.css";
+import { Fragment } from 'react';
+import { Route, Switch, Redirect } from 'react-router-dom';
+
+import Home from './pages/Home';
+import Projects from './pages/Projects';
+import Skills from './pages/Skills';
+import ContactMe from './pages/ContactMe';
+import NotFound from './pages/NotFound';
+import Layout from './components/Layout/Layout';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn
-        </a>
-      </header>
-    </div>
+    <Fragment>
+      <Layout>
+        <Switch>
+          <Route path='/' exact>
+            <Redirect to='/Home' />
+          </Route>
+          <Route path='/home'>
+            <Home />
+          </Route>
+          <Route path='/skills'>
+            <Skills />
+          </Route>
+          <Route path='/projects'>
+            <Projects />
+          </Route>
+          <Route path='/contact-me'>
+            <ContactMe />
+          </Route>
+          <Route path='*'>
+            <NotFound />
+          </Route>
+        </Switch>
+      </Layout>
+    </Fragment>
   );
 }
 
