@@ -1,13 +1,14 @@
 import { Fragment } from 'react';
 
 import Nav from './Nav';
+import classes from './Layout.module.css'
 
 const Layout = props => {
   return (
-    <Fragment>
+    <div className={classes.layout}>
       <Nav />
       <main>{props.children}</main>
-    </Fragment>
+    </div>
   );
 };
 

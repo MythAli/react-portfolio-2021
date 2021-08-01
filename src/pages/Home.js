@@ -1,9 +1,10 @@
 import { Fragment } from 'react';
+import Intro from '../components/home/Intro/Intro';
 
 const Home = props => {
   return (
     <Fragment>
-      <h1>Home</h1>
+      <Intro />
     </Fragment>
   );
 };
