@@ -1,6 +1,7 @@
 .layout {
-    height: 100vh;
-  background-image: url('../../images/background-left.jpg');
+  height: 200vh;
+  width: 100vw;
+  background-image: url('../../images/background.jpg');
   background-position: bottom;
   background-size: 100%;
   background-repeat: no-repeat;

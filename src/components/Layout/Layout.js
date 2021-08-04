@@ -1,5 +1,3 @@
-import { Fragment } from 'react';
-
 import Nav from './Nav';
 import classes from './Layout.module.css'
 

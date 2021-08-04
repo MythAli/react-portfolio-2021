@@ -1,59 +1,48 @@
 @import url('https://fonts.googleapis.com/css2?family=WindSong&display=swap');
 
 .intro {
+  text-align: center;
+}
+
+.shadow {
+  width: fit-content;
+  margin: auto;
   padding: 2rem 3rem;
-  position: relative;
-  left: 5%;
-  top: 5vh;
   border-radius: 50px;
+  animation: shadowgrow 1000ms forwards;
+}
+
+@keyframes shadowgrow {
+  from {
+    box-shadow: rgba(0, 0, 0, 0) 0px 54px 55px, rgba(0, 0, 0, 0) 0px -12px 30px,
+      rgba(0, 0, 0, 0) 0px 4px 6px, rgba(0, 0, 0, 0) 0px 12px 13px,
+      rgba(0, 0, 0, 0) 0px -3px 5px;
+  }
+  to {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 54px 55px,
+      rgba(0, 0, 0, 0.22) 0px -12px 30px, rgba(0, 0, 0, 0.22) 0px 4px 6px,
+      rgba(0, 0, 0, 0.27) 0px 12px 13px, rgba(0, 0, 0, 0.19) 0px -3px 5px;
+  }
 }
 
 .name {
-  box-shadow: rgba(255, 255, 255, 0.25) 0px 54px 55px,
-    rgba(255, 255, 255, 0.12) 0px -12px 30px,
-    rgba(255, 255, 255, 0.12) 0px 4px 6px,
-    rgba(255, 255, 255, 0.17) 0px 12px 13px,
-    rgba(255, 255, 255, 0.09) 0px -3px 5px;
-}
-
-.initiation {
-  font-size: 3rem;
-}
-
-.letter {
   font-family: 'WindSong', cursive;
-  font-size: 4rem;
 }
 
-.profession {
-  font-size: 3rem;
-}
-
-.name,
-.initiation,
-.profession {
-  padding: 1rem;
-}
-
-.initiation,
-.letter,
-.profession {
-  /* padding: 1rem; */
-  width: fit-content;
-  position: relative;
-  left: 5%;
-  top: 5vh;
-  animation: slidein 900ms;
+.slide {
+  font-size: 6rem;
+  animation: slideIn 1s ease forwards;
+  animation-delay: calc(var(--order) * 100ms);
 }
 
 @keyframes slidein {
   from {
-    margin-left: 100%;
-    opacity: 0;
+    transform: translateX(75vw);
+    /* opacity: 0; */
   }
 
   to {
-    margin-left: 0%;
-    opacity: 1;
+    transform: translateX(0);
+    /* opacity: 1; */
   }
 }

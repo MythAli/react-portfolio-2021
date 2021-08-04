@@ -16,6 +16,5 @@
 }
 
 .active {
-  border-bottom: 5px solid black;
-  border-radius: 10px;
+  color: grey;
 }
