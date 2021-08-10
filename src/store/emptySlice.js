@@ -6,7 +6,7 @@ const somethingSlice = createSlice({
   name: 'something',
   initialState: somethingInitial,
   reducers: {
-    
+    // ... reducers
   },
 });
 
