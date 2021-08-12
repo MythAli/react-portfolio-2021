@@ -5,9 +5,7 @@ const somethingInitial = {};
 const somethingSlice = createSlice({
   name: 'something',
   initialState: somethingInitial,
-  reducers: {
-    // ... reducers
-  },
+  reducers: {},
 });
 
 export const somethingActions = somethingSlice.actions;
